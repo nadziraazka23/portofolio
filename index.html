@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero</title>
+    <style>
+      body {
+  background-color: #f4f4f4;
+  background: url("biru.jpg") no-repeat center center/cover;
+  color: #333;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: black;
+}
+
+.hero img {
+  width: 290px;
+  height: 290px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid skyblue;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3);
+  margin-right: 50px;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.hero-content .btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: white;
+  color: skyblue;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.hero-content .btn:hover {
+  background: #ddd;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero img {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+}
+
+.heading-porto {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 40px;
+  color: #f78fb3;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+  letter-spacing: 1px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #FFDCE0;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s;
+  border:2px solid black;
+  margin:5px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-body h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: black;
+}
+
+.card-body p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.4;
+}
+
+.contact-section {
+  background: #fff;
+  padding: 50px 20px;
+  max-width: 800px;
+  margin: 50px auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.contact-section p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.contact-item {
+  font-size: 1rem;
+  color: #333;
+}
+
+.contact-item span {
+  font-weight: bold;
+  color: #007bff;
+}
+
+.social-links {
+  margin: 20px 0;
+}
+
+.social-links a {
+  margin: 0 10px;
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: #007bff;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #0056b3;
+}
+
+.btn-whatsapp {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #25d366;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+  background: #1ebd5a;
+}
+
+
+ footer {
+      color: #222;
+      padding: 20px 10px;
+      text-align: center;
+    }
+
+    footer .links {
+      margin-bottom: 10px;
+    }
+
+    footer .links a {
+      color: #222;
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    footer .links a:hover {
+      text-decoration: underline;
+    }
+
+    footer p {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+    </style>
+</head>
+
+<body>
+    <section class="hero">
+        <img src="azka.jpg" alt="Foto Profil">
+        <div class="hero-content">
+            <h1>Nadzira Azka</h1>
+            <p>Pelajar | Smkn 2 Purwakarta | Pengembangan Perangkat Lunak dan Gim (PPLG)</p>
+            <a href="#" class="btn">Explore my world</a>
+        </div>
+    </section>
+    
+	<h1 class="heading-porto">About me</h1>
+	<section class="grid">
+	  <div class="card">
+	    <div class="card-body">
+	      <p>Halo! Saya <strong>Nadzira Azka</strong>, siswi SMKN 2 Purwakarta dengan jurusan Pengembangan Perangkat Lunak dan Gim (PPLG). di sekolah saya mempelajari dasar-dasar pemrograman dan pembuatan website.</p>
+	    </div>
+	  </div>
+	  
+	  	  <div class="card">
+	    <div class="card-body">
+	      <p>Bagi saya, belajar di bidang ini bukan cuma soal kode, tapi juga tentang bagaimana membuat sesuatu yang berguna dan bisa terus dikembangkan. saya ingin terus belajar dan mencoba hal-hal baru agar bisa menemukan arah yang tepat untuk masa depanku. Saya juga bermimpi untuk bisa bekerja di perusahaan ternama dan memiliki bisnis di masa depan nanti.</p>
+	    </div>
+	  </div>
+	</section>
+	
+	<h1 class="heading-porto">Hobbie</h1>
+
+    <section class="grid">
+        <div class="card">
+            <img src="musik.jpg" alt="hobi1">
+            <div class="card-body">
+                <h3>•Mendengarkan musik</h3>
+                <p>Saya suka mendengarkan musik karena bisa membantu saya fokus saat belajar dan membuat suasana hati jadi lebih tenang. Dari musik, saya juga sering dapat inspirasi baru untuk berkarya.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="canva.jpg" alt="hobi2">
+            <div class="card-body">
+                <h3>•Mendesain canva</h3>
+                <p>Canva jadi tempat saya menuangkan ide desain dengan bebas, dari membuat poster sampai konten yang penuh warna.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="masak.jpg" alt="hobi3">
+            <div class="card-body">
+                <h3>•Memasak</h3>
+                <p>Memasak bagi saya bukan cuma kegiatan sehari-hari, tapi juga cara untuk berkreasi dan menciptakan ide baru berupa resep-resep baru. Dari sini saya belajar pentingnya ketelitian dan kesabaran.</p>
+            </div>
+        </div>
+    </section>
+	
+		<h1 class="heading-porto">Portofolio</h1>
+
+    <section class="grid">
+        <div class="card">
+            <img src="projek1.jpg" alt="Project 1">
+            <div class="card-body">
+                <h3>Project 1</h3>
+  <p>Project ini saya buat saat pertama belajar dasar pemrograman web. Saya mempelajari cara membuat Judul dan paragraf menggunakan HTML. Melalui project ini, saya belajar mengenal elemen dasar pada web</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="projek2.jpg" alt="Project 2">
+            <div class="card-body">
+                <h3>Project 2</h3>
+                <p>Pada projek 2 ini,saya belajar cara memasukan foto dan vidio youtube menggunakan html pada halaman web.</p>
+            </div>
+        </div>
+        </section>
+
+<section class="grid">
+        <div class="card">
+            <img src="projek3.jpg" alt="Project 3">
+            <div class="card-body">
+                <h3>Project 3</h3>
+                <p>Pada projek ke 3,saya di ajarkan cara menbuat tabel rowspan dan colspan dengan warna menggunakan html dan css.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <img src="projek4.jpg" alt="Project 3">
+            <div class="card-body">
+                <h3>Project 4</h3>
+                <p>Pada projek ke 4 ini saya belajar membuat navdar tentang informasi smkn 2 purwakarta dan membuat formulir menggunakan html dan css.</p>
+            </div>
+        </div>
+    </section>
+	
+	
+	<section class="contact-section" id="contact">
+        <h2>Contact Me</h2>
+        <p>Yuk terhubung! Kamu bisa menghubungi saya lewat nomor, email, atau sosial media berikut:</p>
+
+        <div class="contact-info">
+            <div class="contact-item">📞 <span>Phone:</span> +62 877-7221-7263</div>
+            <div class="contact-item">✉️ <span>Email:</span> nadzira230710@gmail.com</div>
+            <div class="contact-item">📍 <span>Location:</span> Purwakarta,Jawa barat,Indonesia</div>
+        </div>
+
+        <div class="social-links">
+            <a href="https://www.instagram.com/ndzrwhyy?igsh=MXhpaW0yOXgweHJsYQ==" target="_blank">Instagram</a>
+            <a href="https://linkedin.com/in/username" target="_blank">LinkedIn</a>
+            <a href="https://github.com/username" target="_blank">GitHub</a>
+        </div>
+
+        <a href="https://wa.me/6287772217263?text=Halo%20saya%20tertarik%20dengan%20portfolio%20anda"
+            class="btn-whatsapp" target="_blank">
+            💬 Kirim Pesan via WhatsApp
+        </a>
+    </section>
+	
+	
+	<footer>
+		<div class="links">
+		  <a href="#">Beranda</a>
+		  <a href="#">Tentang</a>
+		  <a href="#">Layanan</a>
+		  <a href="#">Kontak</a>
+		</div>
+		<p>&copy; Nadzira azka | PPLG smkn 2 Purwakarta.</p>
+	</footer>
+</body>
+
+</html>
